@@ -6,11 +6,11 @@ All Easypack API [options](./Options) are allowed.
 
 ## How to choose
 - You want to programmatically create the configuration?
-| `.pack.js` if for you
+> `.pack.js` if for you
 - You have a static configuration that only applies to your simple single package?
-| `.packrc` is for you
+> `.packrc` is for you
 - What we recommend
-| `.packrc` is first choice
+> `.packrc` is first choice
 
 ## Examples
 ### `.packrc`
