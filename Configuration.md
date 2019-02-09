@@ -1,0 +1,1 @@
+Easypack works on non-configuration to build, this means you can build a package that adaptive most common requirement.
