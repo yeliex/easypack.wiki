@@ -40,7 +40,7 @@ module.exports = () => {
 ## Overrides
 For some special requirement, you may want to modify the configuration for the compiler easypack using, such as `webpack`, `babel`, `rollup` and so on.
 
-### [options.overrides](/Options/overrides)
+### [options.overrides](./Options/overrides)
 You can modify overrides file path by `options.overrides`. 
 
 For example, if `options.target === 'bundle'`, easypack use `webpack` to build, so you can just modify webpack options in your `overrides.js` file.
